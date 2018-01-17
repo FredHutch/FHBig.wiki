@@ -1,0 +1,6 @@
+Bioinformaticians come from many backgrounds, each of us honing different skills and areas of expertise.  This page is for helping each other find collaborators with complementary knowledge or overlapping interests.  Please list your name, division, and some key words that describe how you approach the field.  Need ideas? Check out or add to this [list of topics(https://github.com/FredHutch/FHBig/wiki/Expertise-Keywords) and [here](https://help.github.com/articles/organizing-information-with-tables/) for help on working with markdown tables.  
+
+| Name | Division | Keywords |
+| --- | --- | --- |
+| Amy Paguirigan | Clinical Research Division | Genomic data coordination, Single cell genetics, Intratumoral Heterogeneity |
+| Dror Berel | VIDD | computational biologist, R/Bioconductor, multi omic data integration and analysis |
