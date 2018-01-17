@@ -162,3 +162,6 @@
 - malaria
 
 
+### Computational tools
+- R/Bioconductor
+- Python
