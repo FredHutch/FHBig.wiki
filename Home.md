@@ -1,5 +1,3 @@
-Welcome to the FHBig wiki! Please add your name, affiliation and your general area of expertise.
+Welcome to the FHBig wiki! 
 
--- Amy Paguirigan, Clinical Research Division, Genomic data coordination, Single cell genetics, Intratumoral Heterogeneity
-
--- Dror Berel, VIDD, computational biologist, R/Bioconductor, multi omic data integration and analysis
+We will be working on the structure and content of the wiki over time, but for now please add your name and info to growing list of our local [Experts](https://github.com/FredHutch/FHBig/wiki/Expertise).
