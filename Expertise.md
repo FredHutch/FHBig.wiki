@@ -4,5 +4,5 @@ Bioinformaticians come from many backgrounds, each of us honing different skills
 | --- | --- | --- |
 | Amy Paguirigan | Clinical Research Division | Genomic data coordination, Single cell genetics, Intratumoral Heterogeneity |
 | Dror Berel | VIDD | computational biologist, R/Bioconductor, multi omic data integration and analysis |
-| Sean Maden | CRD | Job Title: Research Data Analyst Assistant. Subject: Epigenetics of gastroesophageal cancers using methylation arrays |                                                               
+| Sean Maden | CRD | Job Title: Research Data Analyst Assistant. Description/Topic: Epigenetics (esp. methylation) of gastrointestinal cancers |                                                               
 
