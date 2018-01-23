@@ -6,3 +6,4 @@ Bioinformaticians come from many backgrounds, each of us honing different skills
 | Dror Berel | VIDD | computational biologist, R/Bioconductor, multi omic data integration and analysis |
 | Sean Maden | CRD | Job Title: Research Data Analyst Assistant. Description/Topic: Epigenetics (esp. methylation) of gastrointestinal cancers |                                                               
 | Patty Galipeau | HB | clonal evolution, genetic heterogeneity, WGS, genomics analysis tools, chromosomal instability, cancer prevention, project management|
+| Lisa McFerrin | STTR | R, TCGA, Oncoscape, web development, visualization, biorepository management, Caisis/RedCapClinical data abstraction |
