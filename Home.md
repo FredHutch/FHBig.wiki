@@ -4,4 +4,4 @@ We will be working on the structure and content of the wiki over time.  Please f
 
 
 - Add your name and info to the growing list of our local [Experts](https://github.com/FredHutch/FHBig/wiki/Expertise)
-- Describe and link to helpful [Resources](https://github.com/FredHutch/FHBig/wiki/Resources)
+- Descriptions and links to helpful [Resources](https://github.com/FredHutch/FHBig/wiki/Resources)
