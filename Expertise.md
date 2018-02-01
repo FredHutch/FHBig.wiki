@@ -7,3 +7,4 @@ Bioinformaticians come from many backgrounds, each of us honing different skills
 | Sean Maden | CRD | Job Title: Research Data Analyst Assistant. Description/Topic: Epigenetics (esp. methylation) of gastrointestinal cancers |                                                               
 | Patty Galipeau | HB | clonal evolution, genetic heterogeneity, WGS, genomics analysis tools, chromosomal instability, cancer prevention, project management|
 | Lisa McFerrin | STTR | R, TCGA, Oncoscape, web development, visualization, biorepository management, Caisis/RedCapClinical data abstraction |
+| Chao-Jen Wong | HB | R, Bioconductor, genomics analysis tools, PDE|
