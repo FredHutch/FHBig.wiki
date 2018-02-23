@@ -1,4 +1,6 @@
-# [Scientific Computation](https://teams.fhcrc.org/sites/citwiki/SciComp/)
+# Scientific Computation
+
+### [SciComp Wiki](https://teams.fhcrc.org/sites/citwiki/SciComp/)
 
 ### Consulting Hours
 - __HPC/Cloud: Tuesdays 3pm in Thomas D3-106.__
@@ -22,5 +24,5 @@ Any and all SciComp resources, questions, products, and services are covered at 
 - Drop-in hours: Tuesday, 1:30PM-3:30PM in Thomas Building room DE-795. 
 - By appointment: contact bioinformatics[at]fredhutch[dot]org
 
-# [Fredhutch.IO](www.fredhutch.io)
+# Fredhutch.IO
 __[Fredhutch.IO](www.fredhutch.io) - Education about and promote access to computational resources at Fred Hutch.__ The initiative was started by Erick Matsen and Brian Claywell.
