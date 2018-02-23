@@ -10,3 +10,4 @@ This page is designed to share:
 - [Omics Workflows](https://github.com/FredHutch/FHBig/wiki/omics-workflows)
 - [single cell RNAseq (scRNAseq)](https://github.com/FredHutch/FHBig/wiki/scRNAseq)
 - [Hutch Computational Resources](https://github.com/FredHutch/FHBig/wiki/FredHutch%27s-Computational-Resources)
+- [Data Portals](https://github.com/FredHutch/FHBig/wiki/Data-Portals)
