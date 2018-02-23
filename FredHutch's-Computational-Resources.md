@@ -1,6 +1,6 @@
-# [SciComp](https://teams.fhcrc.org/sites/citwiki/SciComp/)
+# [Scientific Computation](https://teams.fhcrc.org/sites/citwiki/SciComp/)
 
-## Hours
+## Consulting Hours
 - __HPC/Cloud: Tuesdays 3pm in Thomas D3-106.__
 The focus here is on AWS, AWS Batch, and doAzureParallel in R​, but any
 questions about new technologies are welcome. Please arrive at the
