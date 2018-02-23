@@ -1,6 +1,6 @@
 # [Scientific Computation](https://teams.fhcrc.org/sites/citwiki/SciComp/)
 
-## Consulting Hours
+### Consulting Hours
 - __HPC/Cloud: Tuesdays 3pm in Thomas D3-106.__
 The focus here is on AWS, AWS Batch, and doAzureParallel in R​, but any
 questions about new technologies are welcome. Please arrive at the
@@ -12,7 +12,7 @@ The SciComp Next Gen HPC/Cloud Consulting hours are schedules from Jan
 - __General: Wednesdays, 10am - 12pm, M2-B102.__
 Any and all SciComp resources, questions, products, and services are covered at Office Hours. Come at any time.
 
-## Some topics
+### Some topics
 - [Cluster best practices](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Cluster%20best%20practices.aspx)
 - [How to run your own Docker host](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/How%20to%20run%20your%20own%20Docker%20host.aspx)
 - [Getting AWS Credentials](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Getting%20AWS%20Credentials.aspx)
