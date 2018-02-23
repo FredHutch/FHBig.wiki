@@ -20,6 +20,6 @@ Any and all SciComp resources, questions, products, and services are covered at 
 
 # Bioinformatics Consutling
 - Drop-in hours: Tuesday, 1:30PM-3:30PM in Thomas Building room DE-795. 
-- By appointment: contact 
+- By appointment: contact bioinformatics[at]fredhutch[dot]org
 
 # [Fredhutch.IO](www.fredhutch.io)
