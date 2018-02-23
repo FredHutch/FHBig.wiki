@@ -28,6 +28,7 @@ Any and all SciComp resources, questions, products, and services are covered at 
 # Fredhutch.IO
 __[Fredhutch.IO](www.fredhutch.io) - Education about and promote access to computational resources at Fred Hutch.__ The initiative was started by Erick Matsen and Brian Claywell.
 
-# [Bioconductor](www.bioconductor.org)
+# Extra Resources
 
+## [Bioconductor](www.bioconductor.org)
 - [Intermediate R/Bioc Training course](https://github.com/Bioconductor/UseBioconductor)
