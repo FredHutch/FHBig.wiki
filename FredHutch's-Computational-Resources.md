@@ -23,3 +23,4 @@ Any and all SciComp resources, questions, products, and services are covered at 
 - By appointment: contact bioinformatics[at]fredhutch[dot]org
 
 # [Fredhutch.IO](www.fredhutch.io)
+__[Fredhutch.IO](www.fredhutch.io) - Education about and promote access to computational resources at Fred Hutch.__ The initiative was started by Erick Matsen and Brian Claywell.
