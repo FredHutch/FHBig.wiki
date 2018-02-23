@@ -1,4 +1,4 @@
-# Scientific Computation Resources
+# Scientific Computation (SciComp) Resources
 
 ### [SciComp Wiki](https://teams.fhcrc.org/sites/citwiki/SciComp/)
 
