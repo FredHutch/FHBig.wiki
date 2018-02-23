@@ -1,4 +1,4 @@
-# Scientific Computation (SciComp) Resources
+# Scientific Computating (SciComp) Resources
 
 ### [SciComp Wiki](https://teams.fhcrc.org/sites/citwiki/SciComp/)
 
@@ -15,12 +15,13 @@ The SciComp Next Gen HPC/Cloud Consulting hours are schedules from Jan
 Any and all SciComp resources, questions, products, and services are covered at Office Hours. Come at any time.
 
 ### Some topics
-- [Cluster best practices](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Cluster%20best%20practices.aspx)
+- [Cluster est practices](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Cluster%20best%20practices.aspx)
 - [How to run your own Docker host](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/How%20to%20run%20your%20own%20Docker%20host.aspx)
 - AWS Batch. Coming soon...
 - [Getting AWS Credentials](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Getting%20AWS%20Credentials.aspx)
 - [How to use Economy File Storage](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/How%20to%20use%20Economy%20File%20Storage.aspx)
-- [Training Materials](https://teams.fhcrc.org/sites/citwiki/SciComp/Training%20Materials/Forms/AllItems.aspx)
+- [SciComp Discourse site](http://discourse.fhcrc.org/)
+- [Training materials](https://teams.fhcrc.org/sites/citwiki/SciComp/Training%20Materials/Forms/AllItems.aspx)
 
 # Bioinformatics Consutling
 - Drop-in hours: Tuesday, 1:30PM-3:30PM in Thomas Building room DE-795. 
