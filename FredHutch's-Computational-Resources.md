@@ -20,6 +20,7 @@ Any and all SciComp resources, questions, products, and services are covered at 
 - AWS Batch. Coming soon...
 - [Getting AWS Credentials](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Getting%20AWS%20Credentials.aspx)
 - [How to use Economy File Storage](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/How%20to%20use%20Economy%20File%20Storage.aspx)
+- [Training Materials](https://teams.fhcrc.org/sites/citwiki/SciComp/Training%20Materials/Forms/AllItems.aspx)
 
 # Bioinformatics Consutling
 - Drop-in hours: Tuesday, 1:30PM-3:30PM in Thomas Building room DE-795. 
