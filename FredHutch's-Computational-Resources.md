@@ -29,7 +29,7 @@ Any and all SciComp resources, questions, products, and services are covered at 
 - __Drop-in hours__: Tuesday, 1:30PM-3:30PM in Thomas Building room DE-795. 
 - __By appointment__: contact bioinformatics[at]fredhutch[dot]org
 
-### Product
+### Products
 - Hutchbase 3.0 (add website)
 
 # Fredhutch.IO
