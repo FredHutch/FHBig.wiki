@@ -37,5 +37,5 @@ __[Fredhutch.IO](www.fredhutch.io) - Education about and promote access to compu
 
 # Extra Resources
 
-## [Bioconductor](www.bioconductor.org)
+### [Bioconductor](www.bioconductor.org)
 - [Intermediate R/Bioc Training course](https://github.com/Bioconductor/UseBioconductor)
