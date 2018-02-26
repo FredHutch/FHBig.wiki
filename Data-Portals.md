@@ -2,3 +2,4 @@
 - [TumorPortal](http://www.tumorportal.org/)
 - [ICGA Data Portal](https://dcc.icgc.org/)
 - [TCGA on AWS](https://aws.amazon.com/public-datasets/tcga/)
+- [Cancer Genomic Cloud](http://www.cancergenomicscloud.org/)
