@@ -17,8 +17,9 @@ Any and all SciComp resources, questions, products, and services are covered at 
 ### Some useful topics
 - [Cluster best practices](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Cluster%20best%20practices.aspx)
 - [How to run your own Docker host](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/How%20to%20run%20your%20own%20Docker%20host.aspx)
-- [AWS Batch Wrapper](https://github.com/FredHutch/fredhutch_batch_wrapper)
 - [Getting AWS Credentials](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Getting%20AWS%20Credentials.aspx)
+- [Using AWS Batch](https://fredhutch.github.io/aws-batch-at-hutch-docs/)
+- [AWS Batch Wrapper](https://github.com/FredHutch/fredhutch_batch_wrapper)
 - [How to use Economy File Storage](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/How%20to%20use%20Economy%20File%20Storage.aspx)
 - [SciComp Discourse site](http://discourse.fhcrc.org/)
 - [Training materials](https://teams.fhcrc.org/sites/citwiki/SciComp/Training%20Materials/Forms/AllItems.aspx)
