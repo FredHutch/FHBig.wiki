@@ -14,7 +14,7 @@ The SciComp Next Gen HPC/Cloud Consulting hours are schedules from Jan
 - __General: Wednesdays, 10am - 12pm, M2-B102.__
 Any and all SciComp resources, questions, products, and services are covered at Office Hours. Come at any time.
 
-### Some topics
+### Some useful topics
 - [Cluster best practices](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Cluster%20best%20practices.aspx)
 - [How to run your own Docker host](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/How%20to%20run%20your%20own%20Docker%20host.aspx)
 - AWS Batch. Coming soon...
@@ -31,11 +31,15 @@ Any and all SciComp resources, questions, products, and services are covered at 
 
 ### Products
 - Hutchbase 3.0 (add website)
+- Pipelines ...
 
 # Fredhutch.IO
 __[Fredhutch.IO](www.fredhutch.io) - Education about and promote access to computational resources at Fred Hutch.__ The initiative was started by Erick Matsen and Brian Claywell.
 
 # Extra Resources
+
+### AWS documentation
+- [AWS Batch](https://docs.aws.amazon.com/cli/latest/reference/batch/index.html)
 
 ### [Bioconductor](www.bioconductor.org)
 - [Intermediate R/Bioc Training course](https://github.com/Bioconductor/UseBioconductor)
