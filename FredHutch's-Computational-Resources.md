@@ -15,7 +15,7 @@ The SciComp Next Gen HPC/Cloud Consulting hours are schedules from Jan
 Any and all SciComp resources, questions, products, and services are covered at Office Hours. Come at any time.
 
 ### Some topics
-- [Cluster est practices](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Cluster%20best%20practices.aspx)
+- [Cluster best practices](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Cluster%20best%20practices.aspx)
 - [How to run your own Docker host](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/How%20to%20run%20your%20own%20Docker%20host.aspx)
 - AWS Batch. Coming soon...
 - [Getting AWS Credentials](https://teams.fhcrc.org/sites/citwiki/SciComp/Pages/Getting%20AWS%20Credentials.aspx)
