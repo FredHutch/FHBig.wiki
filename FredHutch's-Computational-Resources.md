@@ -31,7 +31,7 @@ Any and all SciComp resources, questions, products, and services are covered at 
 - __By appointment__: contact bioinformatics[at]fredhutch[dot]org
 
 ### Products
-- Hutchbase 3.0 (add website)
+- [Hutchbase](http://hutchbase.fhcrc.org/base2/) 
 - Pipelines ...
 
 # Fredhutch.IO
