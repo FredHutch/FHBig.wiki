@@ -8,3 +8,4 @@ Bioinformaticians come from many backgrounds, each of us honing different skills
 | Patty Galipeau | HB | clonal evolution, genetic heterogeneity, WGS, genomics analysis tools, chromosomal instability, cancer prevention, project management|
 | Lisa McFerrin | STTR | R, TCGA, Oncoscape, web development, visualization, biorepository management, Caisis/RedCapClinical data abstraction |
 | Chao-Jen Wong | HB | Bioinformatics Specialist, R/Bioconductor, RNA-seq and ChIP-seq analysis, repeat element analysis, Cut&Run-seq domain calling, PDE/ODE. [LinkedIn profile](https://www.linkedin.com/in/chao-jen-wong-696a704/). [Github Projects](https://github.com/TapscottLab).|
+| Sam Minot | VIDD | microbiologist, bioinformatician, microbiome impact on human health and disease |
