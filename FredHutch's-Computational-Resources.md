@@ -43,4 +43,5 @@ __[Fredhutch.IO](www.fredhutch.io) - Education about and promote access to compu
 - [AWS Batch](https://docs.aws.amazon.com/cli/latest/reference/batch/index.html)
 
 ### [Bioconductor](www.bioconductor.org)
+- [edX online course introducing Bioconductor](https://www.edx.org/course/introduction-bioconductor-annotation-harvardx-ph525-5x-0)
 - [Intermediate R/Bioc Training course](https://github.com/Bioconductor/UseBioconductor)
