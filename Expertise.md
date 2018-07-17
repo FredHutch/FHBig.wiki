@@ -10,3 +10,4 @@ Bioinformaticians come from many backgrounds, each of us honing different skills
 | Chao-Jen Wong | HB | Bioinformatics Specialist, R/Bioconductor, RNA-seq and ChIP-seq analysis, repeat element analysis, Cut&Run-seq domain calling, PDE/ODE. [LinkedIn profile](https://www.linkedin.com/in/chao-jen-wong-696a704/). [Github Projects](https://github.com/TapscottLab).|
 | Sam Minot | VIDD | microbiologist, bioinformatician, microbiome impact on human health and disease |
 | Hamid Bolouri | Div. Human Biology | multi-omics data analysis and integration, systems/network biology, data visualization for exploratory data analysis, the tumor microenvironment, gene-regulatory interactions in the immune system |
+| Kate Hertweck | fredhutch.io | training in bioinformatics, data management, and reproducible analysis  |
